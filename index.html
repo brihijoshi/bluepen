@@ -4,12 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BluePen</title>
 <meta name="description" content="An interactive look at BluePen: learning what to ask and when to stop for personalized AI interactions.">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="motivation.css"><script src="motivation.js" defer></script><link rel="stylesheet" href="overview.css"><script src="overview.js?v=bluepen-sections-1" defer></script><script src="data.js" defer></script><script src="training-user.js" defer></script><script src="app.js?v=consistent-roles-1" defer></script>
-<link rel="stylesheet" href="template.css"><link rel="stylesheet" href="method.css?v=conversation-focus-2"><link rel="stylesheet" href="typography.css?v=consistent-roles-1"><link rel="stylesheet" href="results.css"><script src="results-data.js" defer></script><script src="results.js" defer></script><script src="evaluation.js" defer></script>
-<link rel="stylesheet" href="examples.css"><script src="examples-data.js" defer></script><script src="examples.js?v=consistent-roles-1" defer></script>
-<link rel="stylesheet" href="navigation.css?v=horizontal-tabs-1"><script src="navigation.js?v=horizontal-tabs-1" defer></script>
-<link rel="stylesheet" href="narrative.css?v=bibtex-1">
-<link rel="stylesheet" href="animation-readability.css">
+<link rel="stylesheet" href="website/styles.css"><link rel="stylesheet" href="website/motivation.css"><script src="website/motivation.js" defer></script><link rel="stylesheet" href="website/overview.css"><script src="website/overview.js?v=bluepen-sections-1" defer></script><script src="website/data.js" defer></script><script src="website/training-user.js" defer></script><script src="website/app.js?v=consistent-roles-1" defer></script>
+<link rel="stylesheet" href="website/template.css"><link rel="stylesheet" href="website/method.css?v=conversation-focus-2"><link rel="stylesheet" href="website/typography.css?v=consistent-roles-1"><link rel="stylesheet" href="website/results.css"><script src="website/results-data.js" defer></script><script src="website/results.js" defer></script><script src="website/evaluation.js" defer></script>
+<link rel="stylesheet" href="website/examples.css"><script src="website/examples-data.js" defer></script><script src="website/examples.js?v=consistent-roles-1" defer></script>
+<link rel="stylesheet" href="website/navigation.css?v=horizontal-tabs-1"><script src="website/navigation.js?v=horizontal-tabs-1" defer></script>
+<link rel="stylesheet" href="website/narrative.css?v=bibtex-1">
+<link rel="stylesheet" href="website/animation-readability.css">
 </head>
 <body>
 <a class="skip" href="#motivation">Skip to the motivation</a>
@@ -19,7 +19,7 @@
 <h1>Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions</h1>
 <p class="authors"><a href="https://brihijoshi.github.io/" target="_blank" rel="noopener">Brihi Joshi</a>, <a href="https://jamesnulliu.github.io/" target="_blank" rel="noopener">Yanchen Liu</a>, <a href="https://www.seanre.com/" target="_blank" rel="noopener" aria-describedby="advising-note">Xiang Ren</a><sup>*</sup>, <a href="https://swabhs.com/" target="_blank" rel="noopener" aria-describedby="advising-note">Swabha Swayamdipta</a><sup>*</sup></p>
 <p id="advising-note"><small>* Equal advising</small></p>
-<div class="institution"><img class="usc-logo" src="assets/usc-logo.png" width="196" height="65" alt="USC, University of Southern California"></div>
+<div class="institution"><img class="usc-logo" src="website/assets/usc-logo.png" width="196" height="65" alt="USC, University of Southern California"></div>
 <div class="hero-actions resource-links" aria-label="Project resources"><a class="button resource-placeholder" href="" aria-disabled="true" title="Link coming soon"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span>PDF</a><a class="button resource-placeholder" href="" aria-disabled="true" title="Link coming soon"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 3 14 18M19 3 5 21"/><path d="m8 3 11 14M5 7l11 14" opacity=".5"/></svg></span>arXiv</a><a class="button resource-placeholder" href="" aria-disabled="true" title="Link coming soon"><span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.08c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.29-5.1-1.25-5.1-5.54 0-1.23.44-2.23 1.15-3.01-.11-.28-.5-1.43.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.22 2.69.11 2.97.71.78 1.15 1.78 1.15 3.01 0 4.3-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.07v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg></span>GitHub</a><a class="button resource-placeholder" href="" aria-disabled="true" title="Link coming soon"><span class="resource-icon" aria-hidden="true"><span class="resource-emoji">🤗</span></span>Hugging Face</a></div>
 </section>
 <nav class="page-contents wrap" aria-label="Table of contents">

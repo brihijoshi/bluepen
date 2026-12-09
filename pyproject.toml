@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bluepen"
+version = "0.1.0"
+description = "Learn when and what to ask for downstream personalization"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+offline = ["torch>=2.2", "transformers>=4.46,<6"]
+
+[project.scripts]
+bluepen = "bluepen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bluepen*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+bluepen = ["*.json", "**/*.json", "**/*.md", "**/*.patch", "**/*.sh"]

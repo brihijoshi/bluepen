@@ -1,0 +1,22 @@
+{
+  "dataset": "bookrec",
+  "id": "reader-example",
+  "context": "Title: Orchard at Dawn. Category: fiction. Rating: 5 of 5. Review: I loved the quiet family story and the descriptions of growing fruit.",
+  "candidate_sets": [
+    {
+      "descriptions": [
+        "Copper Hull — a starship crew faces a mutiny.",
+        "Glass Code — a corporate espionage thriller.",
+        "Harvest Bridge — a family reunites to care for a neglected orchard.",
+        "Snow Line — an expedition crosses a glacier.",
+        "Offset — a comic history of printing.",
+        "Crater Road — essays on space exploration.",
+        "Switchback — a manual for trail runners.",
+        "Four Knots — instructions for sailing small boats.",
+        "The Violet Clock — a puzzle mystery in a museum.",
+        "Copper Market — an introduction to commodities trading."
+      ],
+      "gold_position": 3
+    }
+  ]
+}

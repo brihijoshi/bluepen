@@ -1,0 +1,8 @@
+{
+  "dataset": "mediq",
+  "id": "nurse-example",
+  "question": "Where was the temperature measurement taken?",
+  "options": {"A": "By mouth", "B": "In the ear"},
+  "context": "The nurse recorded an oral temperature using a digital thermometer.",
+  "answer_idx": "A"
+}

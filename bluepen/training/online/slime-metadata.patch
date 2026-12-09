@@ -1,0 +1,30 @@
+--- a/slime/ray/rollout.py
++++ b/slime/ray/rollout.py
+@@ -825,6 +825,7 @@
+                 "rollout_routed_experts",
+                 "prompt",
+                 "teacher_log_probs",
++                "metadata",
+             ]:
+                 if key not in data:
+                     continue
+--- a/slime/backends/megatron_utils/model.py
++++ b/slime/backends/megatron_utils/model.py
+@@ -501,6 +501,7 @@
+                 "rollout_log_probs",
+                 "max_seq_lens",
+                 "teacher_log_probs",
++                "metadata",
+                 "rollout_mask_sums",
+             ],
+             args.data_pad_size_multiplier,
+--- a/slime/backends/megatron_utils/data.py
++++ b/slime/backends/megatron_utils/data.py
+@@ -296,6 +296,7 @@
+                 "multimodal_train_inputs",
+                 "loss_masks",
+                 "sample_indices",
++                "metadata",
+                 "rollout_ids",
+                 "rollout_mask_sums",
+                 "rollout_routed_experts",
