@@ -1,5 +1,9 @@
 # BluePen
 
+This is the code and associated datasets for the paper titled 
+
+>[Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions. *Brihi Joshi, Yanchen Liu, Xiang Ren, Swabha Swayamdipta*]()
+
 BluePen trains an interviewer to ask for information that improves a downstream prediction and to stop when it has enough. The same interview protocol supports ExercisePred, MediQ, and BookRec.
 
 ## Run a MediQ interview
@@ -47,3 +51,5 @@ python -m bluepen.training.offline sft --candidates train.jsonl --inspect
 Install the optional dependencies and run a trainer using the [offline recipes](bluepen/training/offline/README.md).
 
 **GRPO and BluePen** sample conversations from the current policy. BluePen also trains on turn-level critique from the pre-update policy. BookRec’s training reward is mean reciprocal rank. Long interviews incur a turn penalty. The [online training guide](bluepen/training/online/README.md) covers the Slime setup and launch commands.
+
+
